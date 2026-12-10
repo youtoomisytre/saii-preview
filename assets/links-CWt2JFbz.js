@@ -1,1 +1,0 @@
-var e={seat:`#events`,workshop:`#workshops`,introCall:`#companies`,level:`#roadmap`,levelTest:`https://saii-level.netlify.app/`};export{e as t};
